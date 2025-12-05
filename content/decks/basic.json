@@ -1,0 +1,10 @@
+{
+  "id": "basic",
+  "title": "Basic CET-4 Words",
+  "tags": ["cet4", "vocab"],
+  "words": [
+    { "term": "abandon", "definition": "to give up completely" },
+    { "term": "ability", "definition": "the power or skill to do something" },
+    { "term": "absolutely", "definition": "completely; totally" }
+  ]
+}

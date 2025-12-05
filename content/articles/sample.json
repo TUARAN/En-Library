@@ -1,0 +1,10 @@
+{
+  "id": "sample",
+  "title": "Why Learning English Matters",
+  "level": "B1",
+  "tags": ["motivation", "study"],
+  "body": "English connects you to global knowledge, communities, and opportunities. Consistent practice in vocabulary, reading, and speaking builds confidence and fluency.",
+  "questions": [
+    { "q": "What are the benefits of learning English?", "a": ["knowledge", "community", "opportunities"] }
+  ]
+}

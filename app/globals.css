@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+/* simple focus styles */
+*:focus {
+  outline: 3px dashed #FFB7B2;
+  outline-offset: 4px;
+}
+
+body {
+  background-image: radial-gradient(#E2F0CB 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dark body {
+  background-image: radial-gradient(#334155 1px, transparent 1px);
+}

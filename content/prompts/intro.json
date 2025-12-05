@@ -1,0 +1,6 @@
+{
+  "id": "intro",
+  "title": "Introduce Yourself",
+  "tags": ["speaking", "beginner"],
+  "prompt": "Please introduce yourself: name, background, goals in English."
+}
